@@ -1,4 +1,4 @@
-# Remo Cinematic Video Editor
+# Cinematic Video Editor
 
 Created by Remo (Saptashya) Saha.
 
