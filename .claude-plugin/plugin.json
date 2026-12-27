@@ -1,0 +1,9 @@
+{
+  "name": "cinematic-video-editor",
+  "displayName": "Cinematic Video Editor",
+  "version": "1.0.0",
+  "description": "Turn your own clips and a song into a finished cinematic film: best moments picked, cut on the beat, stabilised and colour graded, with speed ramps and transitions.",
+  "author": { "name": "GlobalNodes" },
+  "license": "MIT",
+  "keywords": ["video-editing", "beat-sync", "color-grading", "stabilization", "reels", "cinematic"]
+}
