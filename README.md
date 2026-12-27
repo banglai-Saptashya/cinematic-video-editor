@@ -22,13 +22,15 @@ Then ask for changes in plain words: "make the opening faster", "swap shot 4", "
 
 ## How it works
 
-The plugin contains one skill and ten Python scripts that you can read in `skills/cinematic-video-editor/scripts`. Claude runs them, looks at the still sheets they make, and decides which moments to use and in what order.
+This plugin is written instructions only. It contains no scripts or programs. Following the instructions, Claude measures your song and footage, looks at still frames of every usable moment, writes the shot list, and writes the code that renders the film. Then it checks the finished film and fixes what it finds.
 
-It only edits footage you supply. It uses no AI model to create images, video, voices or music. Beats, camera movement and colours are measured with ordinary signal processing. When a clip is slowed down, in-between frames are made by moving the pixels of the two real frames around them. The whoosh and impact sounds are calculated from sine waves and filtered noise.
+It only edits footage you supply. It does not use any AI image, video, voice or music model. When a clip is slowed down, in-between frames are made by moving the pixels of the two real frames around them. The whoosh and impact sounds are calculated from sine waves and filtered noise.
+
+Because Claude writes the code fresh each time, two edits of the same clips won't be identical.
 
 ## What it needs
 
-Claude needs to be able to run code, with Python 3.10 or later, [FFmpeg](https://ffmpeg.org/download.html), and the Python packages NumPy, SciPy, OpenCV, Pillow, librosa and SoundFile. If a package is missing, Claude tells you and asks before installing it with pip. No graphics card is needed. A 30-second film takes a few minutes to render.
+Claude needs to be able to run code, with Python 3.10 or later, NumPy, SciPy, [OpenCV](https://opencv.org/get-started/), Pillow, [librosa](https://librosa.org/doc/latest/install.html) and SoundFile, plus [FFmpeg](https://ffmpeg.org/download.html). If something is missing, Claude tells you and asks before installing it. No graphics card is needed. Expect a full edit to take a while, since Claude builds, drafts and checks before the final render.
 
 If your clips are too big to attach, connect their folder in the Claude desktop app.
 
@@ -41,7 +43,7 @@ If your clips are too big to attach, connect their folder in the Claude desktop 
 
 ## Privacy
 
-The work happens where Claude runs. The scripts make no network connections, except for the pip install of missing packages if you agree to it. The plugin sends nothing to its author or anyone else. Your clips, song and working files stay in the project folder until you delete them. Your original files are never changed.
+The work happens where Claude runs. The plugin sends nothing to its author or anyone else. Your clips, song and working files stay in the project folder until you delete them. Your original files are never changed.
 
 ## Support
 
